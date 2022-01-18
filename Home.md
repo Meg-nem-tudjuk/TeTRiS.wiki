@@ -1,5 +1,6 @@
-Welcome to the TeTRiS wiki!
+
 Tetris
+
 Feladat megfogalmazás:
 A Tetris játék felépítése Androidra. A játékban 4 kockából felépülő alakzatok jönnek lenne a játéktér tétjéről és zuhannak az aljára. A játék véget ér, ha elérik a játéktér plafonját. Ha vízszintesen sort alkotnak a kockák akkor az a sor törlődik, minden kocka fölötte lejjebb esik és a pontszámláló értéke megnő. A játékos tudja forgatni az alakzatokat, jobbra és balra mozgatni és gyorsabban lehúzni a játéktér aljára.
  
